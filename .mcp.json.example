@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "clickmeeting": {
+      "command": "node",
+      "args": ["/absolute/path/to/clickmeeting-mcp/dist/index.js"],
+      "env": {
+        "CLICKMEETING_API_KEY": "${CLICKMEETING_API_KEY}"
+      }
+    }
+  }
+}
