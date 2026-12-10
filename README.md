@@ -68,6 +68,8 @@ ChatGPT on the web uses MCP through plugins. OpenAI's Secure MCP Tunnel can laun
 
 [The `clickmeeting-webinar` skill](skill/SKILL.md) guides webinar setup, invitations, access, and follow-up. Set up the MCP connection first so the skill has the tools it needs.
 
+After creating a webinar, the skill checks pre-event email reminders. The 24 h and 1 h offsets are suggested workflow defaults, not a product limit. Configure and verify each offset in the webinar’s **Automation** settings in the ClickMeeting panel. The public REST API has no documented operation to set or read reminders, and sending an invitation does not schedule one. Report each offset as confirmed or unverified. Confirmation covers the setting, not email delivery. Flag any reminder window that has already closed. [ClickMeeting registration and reminder settings](https://knowledge.clickmeeting.com/knowledge-base/tools/registration/)
+
 **Claude Code and Codex.** Both clients can load the same folder through symlinks. Run this from the repository root on macOS or Linux. Pulling updates to this checkout also updates the linked skill. If you already have a copy of the skill installed, the commands leave it in place. [Claude Code skill locations](https://code.claude.com/docs/en/skills#choose-where-skills-load) · [Codex skill locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 ```sh

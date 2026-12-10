@@ -42,6 +42,24 @@ Apply these defaults unless the user says otherwise:
 After `create_conference`, report back the **room_url**, the **id**, and the
 scheduled start — the user usually wants the link immediately.
 
+### Pre-event email reminders
+
+After every webinar creation, include a reminder check in the same reply.
+Propose emails 24 h and 1 h before the scheduled start as a workflow default.
+ClickMeeting may support other schedules. For each offset:
+
+- Compare its scheduled instant with the current time using the event's time
+  zone. If it is due or past, say the window has closed and do not promise a send.
+- Direct the organizer to the webinar's **Automation** settings in the
+  ClickMeeting panel to check the enabled pre-event email schedule.
+- Report each offset separately as **confirmed** only when the panel or the
+  organizer confirms that exact setting for this webinar. Otherwise report
+  **unverified** and include any known reason (for example, disabled).
+  Confirmation refers to configuration, not delivery.
+
+The public REST API has no documented operation to set or read these reminders.
+Neither `create_conference` nor `send_invitation_email` configures or verifies them.
+
 ## 2. Multilingual conventions
 
 Match the language to the event audience. Check the language codes documented
